@@ -17,3 +17,13 @@
 * Diagramas de casos de uso / de flujo /relacional /de clases
 * Verificación usuario-superusuario (incluirlo en diagramas)
 * División de tareas pendientes para lograr el objetivo del Sprint
+
+-------------------------------------------------------
+# Sprint 0/ Retrospective meeting 
+## Encuentro 26/4
+
+### Objetivos:
+* Revisión y seguimiento de tareas asignadas en este Sprint
+* Resolución de dudas con respecto a las preguntas planteadas en la última reunión
+* Se discute la finalización del Sprint 0 y si quedó alguna tarea por completar.
+* Se habló de la importancia de enlazar al repositorio de GitHub/Proyecto y alojar el proyecto en una página falsa.
