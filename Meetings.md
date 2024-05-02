@@ -27,3 +27,14 @@
 * Resolución de dudas con respecto a las preguntas planteadas en la última reunión
 * Se discute la finalización del Sprint 0 y si quedó alguna tarea por completar.
 * Se habló de la importancia de enlazar al repositorio de GitHub/Proyecto y alojar el proyecto en una página falsa.
+
+-------------------------------------------------------
+# Sprint 1/ Sprint Planning
+## Encuentro 30/4
+
+### Objetivos:
+* Revisión de las tareas planificadas para la mejora de la Web del Hotel California.
+* Selección y asignación de tareas para este Sprint.
+* Definición de uso de ramas en Git (main -> develop -> [Nro US]-[Descipción]).
+* Definición de relevancia de las tareas para ser cumplidas obligatoriamente en este Sprint.
+* Definición de fecha a culminar estas tareas obligatorias el 06/05/2024.
