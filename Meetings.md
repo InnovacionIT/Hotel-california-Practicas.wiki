@@ -38,3 +38,27 @@
 * Definición de uso de ramas en Git (main -> develop -> [Nro US]-[Descipción]).
 * Definición de relevancia de las tareas para ser cumplidas obligatoriamente en este Sprint.
 * Definición de fecha a culminar estas tareas obligatorias el 06/05/2024.
+
+--------------------------------------------------------------
+
+# Sprint 1/ Daily Meeting
+## Encuentro 03/05
+
+### Objetivos:
+* Definición de fecha a culminar estas tareas obligatorias el 06/05/2024.
+* Demostración de avances de Tareas pendientes
+* Reagrupación de miembros para rotar las responsabilidades y actividades previstas.
+* Revisión de tareas prioritarias.
+
+---------------------------------------------------------------
+
+
+# Sprint 1/ Daily Meeting
+## Encuentro 10/05
+
+### Objetivos:
+* actualización de documentación de readme/ieee830
+* revisión de casos de prueba
+* corrección de los errores sobre los casos de prueba
+* previsión organizativa para el próximo sprint.
+* Tareas obligatorias y prioritarias para cierre sprint logrado.
