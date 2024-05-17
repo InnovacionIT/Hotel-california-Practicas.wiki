@@ -64,3 +64,14 @@
 * corrección de los errores sobre los casos de prueba
 * previsión organizativa para el próximo sprint.
 * Tareas obligatorias y prioritarias para cierre sprint logrado.
+
+-------------------------------------------------------------
+
+
+# Sprint 2/ Sprint Planning
+## Encuentro 15/05
+
+### Objetivos:
+* Se realizó la lectura de los requerimientos del Sprint.
+* Se delegaron los correspondientes To-Do para la elaboración de las TK- US segun corresponda. 
+* Se realiza un ensayo de la pre-entrega del cierre de Sprint. 
