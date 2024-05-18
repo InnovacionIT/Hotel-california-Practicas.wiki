@@ -1,5 +1,8 @@
 #HERRAMIENTA UTILIZADA PARA ASENTAR CADA ENCUENTRO: NOTION (ENLACE: https://www.notion.so/b1b47fe103494c40b35d669c8b4c0797?v=2b8f07ab91c44010bbbdb1a6b3485576&pvs=4)
 
+#Direccion al archivo de Testing Web
+ttps://github.com/InnovacionIT/Hotel-california-Practicas/tree/main/Hotel-california-web/docs/Testing
+
 # Sprint 0/ Review Meeting
 ## Encuentro 19/04
 
