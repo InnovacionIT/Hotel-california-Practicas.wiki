@@ -77,5 +77,18 @@ https://github.com/InnovacionIT/Hotel-california-Practicas/tree/main/Hotel-calif
 
 ### Objetivos:
 * Se realizó la lectura de los requerimientos del Sprint.
-* Se delegaron los correspondientes To-Do para la elaboración de las TK- US segun corresponda. 
+* Se delegaron los correspondientes To-Do para la elaboración de las TK- US según corresponda. 
 * Se realiza un ensayo de la pre-entrega del cierre de Sprint. 
+
+
+-------------------------------------------------------------
+# Sprint 2/ Daily meeting 
+## Encuentro 31/05
+
+### Objetivos:
+* Revisión de tareas designadas para cada uno.
+* Tareas obligatorias y prioritarias logradas. 
+* Revisión de las funcionalidades actuales de la aplicación.
+* Organización para la siguiente reunión. 
+
+-------------------------------------------------------------
