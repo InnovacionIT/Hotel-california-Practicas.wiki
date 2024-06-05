@@ -91,4 +91,14 @@ https://github.com/InnovacionIT/Hotel-california-Practicas/tree/main/Hotel-calif
 * Revisión de las funcionalidades actuales de la aplicación.
 * Organización para la siguiente reunión. 
 
+
+-------------------------------------------------------------
+# Sprint 2/ Review meeting 
+## Encuentro 05/06
+
+### Objetivos:
+* Revisión del progreso del sprint, se discuten los objetivos planteados y los incrementos logrados.
+* Estado de la Aplicación antes del Sprint: descripción de las funcionalidades existentes antes de comenzar el sprint.
+* Presentación y discusión detallada de tareas.
+
 -------------------------------------------------------------
